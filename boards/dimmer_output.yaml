@@ -1,42 +1,44 @@
 output:
   - platform: ledc
     pin: 33
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chl01
   - platform: ledc
     pin: 32
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chl02
   - platform: ledc
     pin: 12
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chl03
   - platform: ledc
     pin: 14
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chl04
 
   - platform: ledc
     pin: 13
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chr01
   - platform: ledc
     pin: 15
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chr02
   - platform: ledc
     pin: 2
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chr03
   - platform: ledc
     pin: 17
-    frequency: 1000Hz
-    inverted: false
+    frequency: 1220Hz
+    inverted: true
     id: chr04
+
+    #Add inverted: true to dimmers
